@@ -1,0 +1,21 @@
+/target/
+*.tmp
+*.partial
+*.exe
+*.pdb
+*.mdx
+*.mdd
+*_unpacked*/
+/_MdxWorkbench/
+/dist/
+/.env
+/.codex/
+
+# Keep upstream tooling and corpus inventories local.
+/vendor/mdictlib/*
+!/vendor/mdictlib/Cargo.toml
+!/vendor/mdictlib/LICENSE
+!/vendor/mdictlib/README.md
+!/vendor/mdictlib/src/
+!/vendor/mdictlib/tests/
+!/vendor/mdictlib/examples/

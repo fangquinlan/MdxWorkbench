@@ -1,0 +1,31 @@
+[package]
+name = "mdx-workbench"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+description = "A high-performance, user-friendly MDX/MDD workbench"
+license = "MIT"
+repository = "https://github.com/fangquinlan/MdxWorkbench"
+
+[dependencies]
+mdictlib = { path = "vendor/mdictlib", features = ["lzo"] }
+miniz_oxide = "0.9"
+flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"] }
+encoding_rs = "0.8"
+tempfile = "3"
+memmap2 = "0.9"
+rayon = "1.12"
+adler2 = "2"
+opencc-fmmseg = "0.13.1"
+regex = "1"
+toml = "1"
+hayro = "0.10"
+lopdf = { version = "0.48", default-features = false }
+image = { version = "0.25", default-features = false, features = ["bmp", "gif", "jpeg", "png", "tiff", "webp"] }
+md-5 = "0.11"
+fax = "0.2"
+serde = { version = "1", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+hayro-jpeg2000 = "0.6"
+zune-jpeg = { version = "0.5", default-features = false }
+
